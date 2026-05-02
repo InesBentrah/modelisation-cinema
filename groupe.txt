@@ -1,0 +1,9 @@
+nom,CM,format
+'Festival de Cannes',27,Festival
+'Warner Bros Studio',28,Studio
+'Cinéma Pathé',29,Salle de cinéma
+'Cinéphiles Associés',30,Club
+'Club du Cinéma Asiatique',31,Club
+'Festival du Film Étranger',32,Festival
+'Festival du Documentaire',33,Festival
+'Cinéma Gaumont',34,Salle de cinéma

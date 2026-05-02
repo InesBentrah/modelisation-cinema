@@ -1,0 +1,37 @@
+idO,titre,genre,typeO,origine
+1,'Inception',2,Film,1
+2,'Interstellar',2,Film,1
+3,'Friends',5,Serie,1
+4,'Breaking Bad',4,Serie,1
+5,'La La Land',13,Film,1
+6,'The Dark Knight',3,Film,1
+7,'The Office',5,Serie,2
+8,'The Shawshank Redemption',4,Film,1
+9,'The Godfather',4,Film,1
+10,'Avengers: Endgame',15,Film,1
+11,'Pulp Fiction',10,Film,1
+12,'Cloud Atlas',2,Film,1
+13,'E.T.',2,Film,1
+14,'Fight Club',3,Film,1
+15,'Pirates of the Caribbean: The Curse of the Black Pearl',3,Film,1
+16,'The Revenant',4,Film,1
+17,'Forrest Gump',4,Film,1
+18,'The Iron Lady',12,Film,3
+19,'The Curious Case of Benjamin Button',4,Film,1
+20,'Gran Torino',4,Film,1
+21,'Big',5,Film,1
+22,'The Sixties',6,Serie,1
+23,'Spielberg',6,Film,1
+24,'A Nightmare on Elm Street',7,Film,1
+25,'Titanic',8,Film,2
+26,'The Notebook',8,Film,1
+27,'Toy Story',9,Film,1
+28,'Fantastic Mr. Fox',9,Film,1
+29,'Shutter Island',10,Film,1
+30,'Edward Scissorhands',11,Film,1
+31,'The Aviator',12,Film,1
+32,'Sully',12,Film,1
+33,'Apollo 13',14,Film,1
+34,'The Break-Up',5,Film,1
+35,'Cougar Town',5,Serie,1
+36,'Fantastic Beasts and Where to Find Them',11,Film,4

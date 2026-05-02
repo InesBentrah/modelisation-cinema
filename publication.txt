@@ -1,0 +1,29 @@
+idP,contenu,date,auteur,conversation
+1,"Je viens de voir le dernier film de Christopher Nolan et je suis absolument bouleversé par sa maîtrise cinématographique. Les effets spéciaux,le jeu d'acteur,la bande sonore,tout était impeccable. Je ne veux pas spoiler,mais la fin m'a laissé sans voix. Une expérience cinématographique à ne pas manquer !",'2024-05-23',1,1
+2,"Hier soir,j'ai regardé un film d'horreur que je ne connaissais pas. Franchement,je suis assez impressionné par la manière dont il a réussi à me tenir en haleine tout au long du film. Les acteurs étaient excellents et l'intrigue était captivante. Si vous êtes amateurs de frissons,je vous le recommande vivement !",'2024-05-24',2,2
+3,"Je reviens tout juste du festival de Cannes et je dois dire que c'était une expérience incroyable ! Des films fantastiques,des rencontres enrichissantes,et une ambiance unique. J'ai hâte de discuter avec vous de mes moments préférés et de découvrir vos impressions sur cet événement.",'2024-05-25',3,3
+4,"Je cherche des recommandations pour un bon film d'action. J'ai envie de quelque chose de palpitant,avec de l'action à gogo et des scènes d'anthologie. Si vous avez des suggestions,je suis preneur !",'2024-05-26',4,4
+5,"Après avoir revisionné Inception pour la énième fois,je suis toujours aussi fasciné par sa complexité et ses différentes interprétations. Je me demande encore ce qui se passe réellement à la fin. Des théories à partager ?",'2024-05-27',5,5
+6,"Je viens de découvrir un petit bijou du cinéma indépendant et je suis totalement sous le charme. La simplicité de l'histoire,la profondeur des personnages,tout m'a touché en plein cœur. Si vous êtes à la recherche de films originaux et émouvants,je vous le recommande vivement !",'2024-05-28',6,6
+7,"Je suis curieux de connaître vos réalisateurs internationaux préférés. Que ce soit des grands noms du cinéma européen,asiatique,ou d'ailleurs,je suis ouvert à toutes les découvertes !",'2024-05-29',7,7
+8,"En tant que cinéaste amateur,je suis toujours à la recherche de conseils et d'astuces pour améliorer mes techniques de réalisation. Si vous avez des conseils à partager,je suis preneur !",'2024-05-30',8,8
+9,"Il y a tellement de classiques du cinéma que j'adore revisiter de temps en temps. De Citizen Kane à The Godfather en passant par Casablanca,ces films ont marqué l'histoire du cinéma et continuent de nous fasciner. Quels sont vos classiques préférés ?",'2024-05-31',9,9
+10,"Je viens de voir le dernier film d'auteur et je dois avouer que j'ai été agréablement surpris par son originalité et sa profondeur. Une véritable bouffée d'air frais dans le paysage cinématographique actuel.",'2024-06-01',10,10
+11,"Quels sont vos moments préférés du cinéma ? Ces scènes qui vous ont marqué et que vous ne vous lassez pas de revoir encore et encore. Pour ma part,il y en a tellement que je ne saurais par où commencer !",'2024-06-02',11,11
+12,"Les prochains événements cinématographiques s'annoncent passionnants ! De nouveaux films à découvrir,des festivals à ne pas manquer,j'ai hâte de partager ces moments avec vous tous.",'2024-06-03',12,12
+13,"Je suis déjà en train de planifier ma participation aux prochains festivals de cinéma. Il y a tellement de films intéressants à découvrir et de rencontres à faire. Si vous avez des recommandations,je suis preneur !",'2024-06-04',13,13
+14,"Vous avez entendu parler des projections à venir dans votre cinéma préféré ? Je compte bien y assister et je serais ravi de vous y croiser !",'2024-06-05',14,13
+15,"J'ai tellement hâte de revivre l'ambiance des festivals de cinéma. Les rencontres,les débats,les projections... C'est une expérience unique que je ne manquerais pour rien au monde !",'2024-06-06',15,13
+16,"Je suis d'accord,Nolan est un maître ! La fin m'a aussi laissé perplexe.",'2024-06-07',2,1
+17,"Je l'ai vu aussi,et cette scène avec le miroir... incroyable !",'2024-06-08',3,2
+18,"Pour un film d'action,je te recommande "Mad Max: Fury Road".",'2024-06-10',5,4
+19,"Ma théorie est que tout cela se passe dans l'esprit de Cobb.",'2024-06-11',6,5
+20,"Quel film indépendant as-tu découvert ? Je suis toujours à la recherche de nouvelles suggestions.",'2024-06-12',7,6
+21,"Je suis un grand fan de Bong Joon-ho,ses films sont fascinants.",'2024-06-13',8,7
+22,"Une astuce que j'ai trouvée utile est de toujours planifier vos scènes en détail avant de filmer.",'2024-06-14',9,8
+23,"Mon classique préféré est sans doute "The Godfather".",'2024-06-15',10,9
+24,"La scène finale de "Casablanca" me fait pleurer à chaque fois.",'2024-06-17',12,11
+25,"Je compte assister au festival de Toronto cette année,hâte de voir ce qu'ils vont présenter.",'2024-06-18',13,13
+26,"Le festival de Sundance est également une expérience à ne pas manquer.",'2024-06-19',14,13
+27,"Je pense assister à la projection de "Inception" la semaine prochaine.",'2024-06-20',15,14
+28,"Rien ne vaut l'ambiance du festival de Venise,surtout en fin de soirée.",'2024-06-21',16,15

@@ -1,0 +1,21 @@
+idG,nom,idGParent
+0,'Cinéma',0
+1,'Cinéma',0
+2,'Science Fiction',1
+3,'Action',1
+4,'Drame',1
+5,'Comédie',1
+6,'Documentaire',1
+7,'Horreur',1
+8,'Romance',1
+9,'Animation',1
+10,'Thriller',1
+11,'Fantastique',1
+12,'Biographie',6
+13,'Musical',1
+14,'Space Opera',2
+15,'Super-Héros',3
+16,'Comédie Romantique',5
+17,'Comédie Romantique',8
+18,'Mockumentaire',6
+19,'Fantaisy Urbaine',11
